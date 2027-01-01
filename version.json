@@ -1,41 +1,41 @@
 {
-  "version": "0.2.38",
+  "version": "0.2.39",
   "url": "https://sf2.seibucup.online/",
-  "notes": "3:3 대전: 이긴 캐릭터가 다음 라운드 시작 직후에 맞아도 체력이 안 줄고 안 넘어지던 문제를 고쳤어요.",
+  "notes": "카운터 표시: 잡기에 맞을 때 COUNTER가 잘못 나오던 문제를 고쳤고, 점프 공격 중에 맞아도 나와요. 기절 게이지가 캐릭터 이름을 덮지 않아요.",
   "files": [
     {
       "path": "SF2Online.exe",
-      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.38/SF2Online.exe",
-      "sha256": "6c07fd873b9b517feabb806f0c1a8723ab16ccff8fe1af51e9b62a665403f93f",
-      "size": 51864860
+      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.39/SF2Online.exe",
+      "sha256": "65dc976d618b9c484de53bf65e077c69c287be59faf53d7aac0808d0e856837c",
+      "size": 51864861
     },
     {
       "path": "netplay/sf2rb.lua",
-      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.38/sf2rb.lua",
-      "sha256": "76cf0fdbef4cd12d25edc0682ef21de1082c3ea3f8a6e9d60eb2b5e5de14ada4",
-      "size": 286326
+      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.39/sf2rb.lua",
+      "sha256": "0fa599df9fe2561fc37c33ddbfa928ecd9cf47ae73ac8ce7e9a194f5db834f1a",
+      "size": 286650
     },
     {
       "path": "netplay/filters.zip",
-      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.38/filters.zip",
+      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.39/filters.zip",
       "sha256": "13d0464c09075bb6546654dc3ef55130eaa80dcc818b11d1843dbd5da679d3d4",
       "size": 561959
     },
     {
       "path": "netplay/plugins/sf2_nowarn/init.lua",
-      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.38/init.lua",
+      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.39/init.lua",
       "sha256": "cf0e0537a630adcafb56fede60c3efee0b50b6696cfbd0e220cf60aa091248b4",
       "size": 1552
     },
     {
       "path": "netplay/plugins/sf2_nowarn/plugin.json",
-      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.38/plugin.json",
+      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.39/plugin.json",
       "sha256": "de264a0cdb49eb40f0dfa6d435f17a945ee117cb6ef638dee3b2bbfdf100e268",
       "size": 181
     },
     {
       "path": "netplay/mame.exe",
-      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.38/mame.exe",
+      "url": "https://github.com/TheGuyV/sf2/releases/download/v0.2.39/mame.exe",
       "sha256": "c79dcf4045975b26fb18b59fb20dc0d85731e9aac54d46816ef908448308f0c5",
       "size": 123876536
     }

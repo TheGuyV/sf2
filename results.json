@@ -1,4 +1,5 @@
 [
+{"when":"2027-01-01 13:22","room":10,"type":"1v1","time":99,"players":2,"score":[0,3],"teams":[3,6],"ft":2,"series":"10-270101132207-8","kind":"king","nicks":["surferKIM","류로켄","",""],"replay":"replays/20270101_132207_surferKIM_vs_류로켄_0-3_p1.sf2r"},
 {"when":"2026-12-27 23:21","room":9,"type":"1v1","time":99,"players":2,"score":[2,1],"teams":[6,7],"ft":2,"series":"9-261227232153-7","kind":"tag","tt":"0,6|8,7","nicks":["류로켄","앙앙","",""],"replay":"replays/20261227_232153_류로켄_vs_앙앙_2-1_p1.sf2r"},
 {"when":"2026-12-27 23:18","room":8,"type":"1v1","time":99,"players":2,"score":[0,2],"teams":[7,6],"ft":2,"series":"8-261227231852-6","kind":"tag","tt":"8,7|0,6","nicks":["앙앙","류로켄","",""],"replay":"replays/20261227_231852_앙앙_vs_류로켄_0-2_p1.sf2r"},
 {"when":"2026-12-27 23:16","room":7,"type":"1v1","time":99,"players":2,"score":[1,2],"teams":[0,8],"ft":2,"series":"7-261227231615-5","kind":"tag","tt":"0,6|8,7","nicks":["류로켄","앙앙","",""],"replay":"replays/20261227_231615_류로켄_vs_앙앙_1-2_p1.sf2r"},
